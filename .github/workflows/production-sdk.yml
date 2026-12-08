@@ -58,9 +58,9 @@ jobs:
           echo 'java -jar /tmp/swagger-codegen-cli.jar "$@"' | sudo tee -a /opt/homebrew/Cellar/swagger-codegen@2/2.4.33/bin/swagger-codegen
           sudo chmod +x /opt/homebrew/Cellar/swagger-codegen@2/2.4.33/bin/swagger-codegen
 
-      - name: Download production swagger spec
+      - name: Download GA swagger spec
         run: |
-          curl -sS https://pforg-api.converge.cloud/swagger/api-spec-prod.json -o /tmp/swagger.yaml
+          curl -fsSL https://pforg-api.converge.cloud/swagger/api-spec-ga.json -o /tmp/swagger.yaml
 
       - name: Extract version from swagger
         id: version
@@ -144,9 +144,9 @@ jobs:
           body: |
             ## Production SDK Release v${{ steps.version.outputs.version }}
             
-            Generated from production swagger specification
+            Generated from GA swagger specification
             
-            **Swagger source:** https://pforg-api.converge.cloud/swagger/api-spec-prod.json
+            **Swagger source:** https://pforg-api.converge.cloud/swagger/api-spec-ga.json
             
             ### Changes
             - Generated SDK for version ${{ steps.version.outputs.version }}
