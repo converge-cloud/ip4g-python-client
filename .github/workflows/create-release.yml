@@ -49,7 +49,7 @@ jobs:
             
             This release was automatically created after merging PR #${{ github.event.pull_request.number }}.
             
-            **Swagger source:** https://pforg-api.converge.cloud/swagger/api-spec-prod.json
+            **Swagger source:** https://pforg-api.converge.cloud/swagger/api-spec-ga.json
             
             
             ### Changes
