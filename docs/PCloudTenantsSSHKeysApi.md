@@ -24,17 +24,8 @@ import ip4g
 from ip4g.rest import ApiException
 from pprint import pprint
 
-# Configure API key authorization: bearerAuth
-configuration = ip4g.Configuration()
-configuration.api_key['Authorization'] = 'YOUR_API_KEY'
-# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-# configuration.api_key_prefix['Authorization'] = 'Bearer'
-# Configure OAuth2 access token for authorization: oauth2
-configuration = ip4g.Configuration()
-configuration.access_token = 'YOUR_ACCESS_TOKEN'
-
 # create an instance of the API class
-api_instance = ip4g.PCloudTenantsSSHKeysApi(ip4g.ApiClient(configuration))
+api_instance = ip4g.PCloudTenantsSSHKeysApi()
 tenant_id = 'tenant_id_example' # str | Tenant ID of a pcloud tenant
 sshkey_name = 'sshkey_name_example' # str | SSH key name for a pcloud tenant
 
@@ -50,8 +41,8 @@ except ApiException as e:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **tenant_id** | **str**| Tenant ID of a pcloud tenant | 
- **sshkey_name** | **str**| SSH key name for a pcloud tenant | 
+ **tenant_id** | **str**| Tenant ID of a pcloud tenant |
+ **sshkey_name** | **str**| SSH key name for a pcloud tenant |
 
 ### Return type
 
@@ -59,7 +50,7 @@ Name | Type | Description  | Notes
 
 ### Authorization
 
-[bearerAuth](../README.md#bearerAuth), [oauth2](../README.md#oauth2)
+No authorization required
 
 ### HTTP request headers
 
@@ -81,17 +72,8 @@ import ip4g
 from ip4g.rest import ApiException
 from pprint import pprint
 
-# Configure API key authorization: bearerAuth
-configuration = ip4g.Configuration()
-configuration.api_key['Authorization'] = 'YOUR_API_KEY'
-# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-# configuration.api_key_prefix['Authorization'] = 'Bearer'
-# Configure OAuth2 access token for authorization: oauth2
-configuration = ip4g.Configuration()
-configuration.access_token = 'YOUR_ACCESS_TOKEN'
-
 # create an instance of the API class
-api_instance = ip4g.PCloudTenantsSSHKeysApi(ip4g.ApiClient(configuration))
+api_instance = ip4g.PCloudTenantsSSHKeysApi()
 tenant_id = 'tenant_id_example' # str | Tenant ID of a pcloud tenant
 sshkey_name = 'sshkey_name_example' # str | SSH key name for a pcloud tenant
 
@@ -107,8 +89,8 @@ except ApiException as e:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **tenant_id** | **str**| Tenant ID of a pcloud tenant | 
- **sshkey_name** | **str**| SSH key name for a pcloud tenant | 
+ **tenant_id** | **str**| Tenant ID of a pcloud tenant |
+ **sshkey_name** | **str**| SSH key name for a pcloud tenant |
 
 ### Return type
 
@@ -116,7 +98,7 @@ Name | Type | Description  | Notes
 
 ### Authorization
 
-[bearerAuth](../README.md#bearerAuth), [oauth2](../README.md#oauth2)
+No authorization required
 
 ### HTTP request headers
 
@@ -138,17 +120,8 @@ import ip4g
 from ip4g.rest import ApiException
 from pprint import pprint
 
-# Configure API key authorization: bearerAuth
-configuration = ip4g.Configuration()
-configuration.api_key['Authorization'] = 'YOUR_API_KEY'
-# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-# configuration.api_key_prefix['Authorization'] = 'Bearer'
-# Configure OAuth2 access token for authorization: oauth2
-configuration = ip4g.Configuration()
-configuration.access_token = 'YOUR_ACCESS_TOKEN'
-
 # create an instance of the API class
-api_instance = ip4g.PCloudTenantsSSHKeysApi(ip4g.ApiClient(configuration))
+api_instance = ip4g.PCloudTenantsSSHKeysApi()
 tenant_id = 'tenant_id_example' # str | Tenant ID of a pcloud tenant
 
 try:
@@ -163,7 +136,7 @@ except ApiException as e:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **tenant_id** | **str**| Tenant ID of a pcloud tenant | 
+ **tenant_id** | **str**| Tenant ID of a pcloud tenant |
 
 ### Return type
 
@@ -171,7 +144,7 @@ Name | Type | Description  | Notes
 
 ### Authorization
 
-[bearerAuth](../README.md#bearerAuth), [oauth2](../README.md#oauth2)
+No authorization required
 
 ### HTTP request headers
 
@@ -193,17 +166,8 @@ import ip4g
 from ip4g.rest import ApiException
 from pprint import pprint
 
-# Configure API key authorization: bearerAuth
-configuration = ip4g.Configuration()
-configuration.api_key['Authorization'] = 'YOUR_API_KEY'
-# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-# configuration.api_key_prefix['Authorization'] = 'Bearer'
-# Configure OAuth2 access token for authorization: oauth2
-configuration = ip4g.Configuration()
-configuration.access_token = 'YOUR_ACCESS_TOKEN'
-
 # create an instance of the API class
-api_instance = ip4g.PCloudTenantsSSHKeysApi(ip4g.ApiClient(configuration))
+api_instance = ip4g.PCloudTenantsSSHKeysApi()
 tenant_id = 'tenant_id_example' # str | Tenant ID of a pcloud tenant
 body = ip4g.SSHKey() # SSHKey | Parameters for the creation of a new SSH key
 
@@ -219,8 +183,8 @@ except ApiException as e:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **tenant_id** | **str**| Tenant ID of a pcloud tenant | 
- **body** | [**SSHKey**](SSHKey.md)| Parameters for the creation of a new SSH key | 
+ **tenant_id** | **str**| Tenant ID of a pcloud tenant |
+ **body** | [**SSHKey**](SSHKey.md)| Parameters for the creation of a new SSH key |
 
 ### Return type
 
@@ -228,7 +192,7 @@ Name | Type | Description  | Notes
 
 ### Authorization
 
-[bearerAuth](../README.md#bearerAuth), [oauth2](../README.md#oauth2)
+No authorization required
 
 ### HTTP request headers
 
@@ -250,17 +214,8 @@ import ip4g
 from ip4g.rest import ApiException
 from pprint import pprint
 
-# Configure API key authorization: bearerAuth
-configuration = ip4g.Configuration()
-configuration.api_key['Authorization'] = 'YOUR_API_KEY'
-# Uncomment below to setup prefix (e.g. Bearer) for API key, if needed
-# configuration.api_key_prefix['Authorization'] = 'Bearer'
-# Configure OAuth2 access token for authorization: oauth2
-configuration = ip4g.Configuration()
-configuration.access_token = 'YOUR_ACCESS_TOKEN'
-
 # create an instance of the API class
-api_instance = ip4g.PCloudTenantsSSHKeysApi(ip4g.ApiClient(configuration))
+api_instance = ip4g.PCloudTenantsSSHKeysApi()
 tenant_id = 'tenant_id_example' # str | Tenant ID of a pcloud tenant
 sshkey_name = 'sshkey_name_example' # str | SSH key name for a pcloud tenant
 body = ip4g.SSHKey() # SSHKey | Parameters for updating a Tenant's SSH Key
@@ -277,9 +232,9 @@ except ApiException as e:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **tenant_id** | **str**| Tenant ID of a pcloud tenant | 
- **sshkey_name** | **str**| SSH key name for a pcloud tenant | 
- **body** | [**SSHKey**](SSHKey.md)| Parameters for updating a Tenant&#39;s SSH Key | 
+ **tenant_id** | **str**| Tenant ID of a pcloud tenant |
+ **sshkey_name** | **str**| SSH key name for a pcloud tenant |
+ **body** | [**SSHKey**](SSHKey.md)| Parameters for updating a Tenant&#39;s SSH Key |
 
 ### Return type
 
@@ -287,7 +242,7 @@ Name | Type | Description  | Notes
 
 ### Authorization
 
-[bearerAuth](../README.md#bearerAuth), [oauth2](../README.md#oauth2)
+No authorization required
 
 ### HTTP request headers
 
@@ -295,4 +250,3 @@ Name | Type | Description  | Notes
  - **Accept**: application/json
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-
